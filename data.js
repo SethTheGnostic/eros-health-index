@@ -1,5 +1,5 @@
 window.EROS_DATA = {
-  "generated_at": "2027-01-01T16:48:28.266663+00:00",
+  "generated_at": "2027-01-02T15:27:35.024324+00:00",
   "title": "Eros Health Index",
   "subtitle": "A transparent prototype for tracking embodied connection, synthetic substitution, relational reciprocity, and generativity.",
   "metrics": [
@@ -363,6 +363,18 @@ window.EROS_DATA = {
         "value": 35.46
       },
       {
+        "year": 2022,
+        "value": 36.03
+      },
+      {
+        "year": 2023,
+        "value": 35.91
+      },
+      {
+        "year": 2024,
+        "value": 35.31
+      },
+      {
         "year": 2025,
         "value": 34.46
       }
@@ -391,6 +403,18 @@ window.EROS_DATA = {
       {
         "year": 2021,
         "value": 9.01
+      },
+      {
+        "year": 2022,
+        "value": 9.51
+      },
+      {
+        "year": 2023,
+        "value": 9.96
+      },
+      {
+        "year": 2024,
+        "value": 9.8
       },
       {
         "year": 2025,
@@ -814,7 +838,7 @@ window.EROS_DATA = {
     "description": "One category-balanced daily digital-pressure signal derived from a private stratified basket and Tranco rank histories. Absolute popularity dominates; a smaller own-history trend term and conservative novelty/intensity/interaction/extremity weighting add resolution. The pressure line shows aggregate GOON movement; the muted ribbon visualizes the middle 50% of adjusted domain pressure. Higher is worse for Eros; individual domains and ranks are not published.",
     "source_name": "Tranco",
     "source_url": "https://tranco-list.eu/api_documentation",
-    "last_updated": "2026-12-31T00:00:00Z",
+    "last_updated": "2027-01-01T00:00:00Z",
     "basket_size": 21,
     "domains_reporting": 21,
     "categories_reporting": 4,
@@ -2661,7 +2685,7 @@ window.EROS_DATA = {
         "timestamp": "2026-11-23T00:00:00Z",
         "open": 49.58,
         "high": 53.0,
-        "low": 44.0,
+        "low": 43.99,
         "close": 49.58,
         "value": 49.58,
         "coverage": 21,
@@ -2671,35 +2695,35 @@ window.EROS_DATA = {
         "timestamp": "2026-11-24T00:00:00Z",
         "open": 49.58,
         "high": 53.01,
-        "low": 44.02,
-        "close": 49.66,
-        "value": 49.66,
+        "low": 44.01,
+        "close": 49.65,
+        "value": 49.65,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-25T00:00:00Z",
-        "open": 49.66,
+        "open": 49.65,
         "high": 53.01,
-        "low": 43.99,
+        "low": 43.98,
+        "close": 49.61,
+        "value": 49.61,
+        "coverage": 21,
+        "category_coverage": 4
+      },
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "open": 49.61,
+        "high": 53.05,
+        "low": 43.96,
         "close": 49.62,
         "value": 49.62,
         "coverage": 21,
         "category_coverage": 4
       },
       {
-        "timestamp": "2026-11-26T00:00:00Z",
-        "open": 49.62,
-        "high": 53.05,
-        "low": 43.96,
-        "close": 49.63,
-        "value": 49.63,
-        "coverage": 21,
-        "category_coverage": 4
-      },
-      {
         "timestamp": "2026-11-27T00:00:00Z",
-        "open": 49.63,
+        "open": 49.62,
         "high": 53.06,
         "low": 43.97,
         "close": 49.63,
@@ -2712,15 +2736,15 @@ window.EROS_DATA = {
         "open": 49.63,
         "high": 53.1,
         "low": 43.95,
-        "close": 49.61,
-        "value": 49.61,
+        "close": 49.6,
+        "value": 49.6,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-29T00:00:00Z",
-        "open": 49.61,
-        "high": 53.08,
+        "open": 49.6,
+        "high": 53.01,
         "low": 43.97,
         "close": 49.64,
         "value": 49.64,
@@ -2730,7 +2754,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-30T00:00:00Z",
         "open": 49.64,
-        "high": 52.97,
+        "high": 52.89,
         "low": 44.02,
         "close": 49.6,
         "value": 49.6,
@@ -2740,7 +2764,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-01T00:00:00Z",
         "open": 49.6,
-        "high": 52.81,
+        "high": 52.72,
         "low": 44.0,
         "close": 49.6,
         "value": 49.6,
@@ -2751,77 +2775,77 @@ window.EROS_DATA = {
         "timestamp": "2026-12-02T00:00:00Z",
         "open": 49.6,
         "high": 52.65,
-        "low": 43.91,
-        "close": 49.58,
-        "value": 49.58,
+        "low": 43.9,
+        "close": 49.57,
+        "value": 49.57,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-03T00:00:00Z",
-        "open": 49.58,
-        "high": 52.71,
+        "open": 49.57,
+        "high": 52.7,
         "low": 43.83,
-        "close": 49.54,
-        "value": 49.54,
+        "close": 49.51,
+        "value": 49.51,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-04T00:00:00Z",
-        "open": 49.54,
+        "open": 49.51,
         "high": 52.88,
         "low": 43.88,
-        "close": 49.49,
-        "value": 49.49,
+        "close": 49.47,
+        "value": 49.47,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-05T00:00:00Z",
-        "open": 49.49,
+        "open": 49.47,
         "high": 52.84,
-        "low": 43.81,
-        "close": 49.45,
-        "value": 49.45,
+        "low": 43.79,
+        "close": 49.42,
+        "value": 49.42,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-06T00:00:00Z",
-        "open": 49.45,
+        "open": 49.42,
         "high": 52.75,
-        "low": 43.84,
-        "close": 49.37,
-        "value": 49.37,
+        "low": 43.82,
+        "close": 49.35,
+        "value": 49.35,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-07T00:00:00Z",
-        "open": 49.37,
+        "open": 49.35,
         "high": 52.72,
-        "low": 43.84,
-        "close": 49.3,
-        "value": 49.3,
+        "low": 43.82,
+        "close": 49.28,
+        "value": 49.28,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-08T00:00:00Z",
-        "open": 49.3,
+        "open": 49.28,
         "high": 52.69,
-        "low": 43.85,
-        "close": 49.22,
-        "value": 49.22,
+        "low": 43.83,
+        "close": 49.2,
+        "value": 49.2,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-09T00:00:00Z",
-        "open": 49.22,
+        "open": 49.2,
         "high": 52.67,
-        "low": 43.93,
+        "low": 43.91,
         "close": 49.19,
         "value": 49.19,
         "coverage": 21,
@@ -2831,7 +2855,7 @@ window.EROS_DATA = {
         "timestamp": "2026-12-10T00:00:00Z",
         "open": 49.19,
         "high": 52.55,
-        "low": 43.93,
+        "low": 43.91,
         "close": 49.15,
         "value": 49.15,
         "coverage": 21,
@@ -2841,7 +2865,7 @@ window.EROS_DATA = {
         "timestamp": "2026-12-11T00:00:00Z",
         "open": 49.15,
         "high": 52.59,
-        "low": 43.99,
+        "low": 43.97,
         "close": 49.16,
         "value": 49.16,
         "coverage": 21,
@@ -2851,7 +2875,7 @@ window.EROS_DATA = {
         "timestamp": "2026-12-12T00:00:00Z",
         "open": 49.16,
         "high": 52.66,
-        "low": 44.08,
+        "low": 44.06,
         "close": 49.18,
         "value": 49.18,
         "coverage": 21,
@@ -2861,7 +2885,7 @@ window.EROS_DATA = {
         "timestamp": "2026-12-13T00:00:00Z",
         "open": 49.18,
         "high": 52.58,
-        "low": 44.14,
+        "low": 44.12,
         "close": 49.17,
         "value": 49.17,
         "coverage": 21,
@@ -2871,7 +2895,7 @@ window.EROS_DATA = {
         "timestamp": "2026-12-14T00:00:00Z",
         "open": 49.17,
         "high": 52.58,
-        "low": 44.21,
+        "low": 44.2,
         "close": 49.15,
         "value": 49.15,
         "coverage": 21,
@@ -2981,69 +3005,79 @@ window.EROS_DATA = {
         "timestamp": "2026-12-25T00:00:00Z",
         "open": 49.21,
         "high": 52.66,
-        "low": 44.29,
-        "close": 49.21,
-        "value": 49.21,
+        "low": 44.28,
+        "close": 49.2,
+        "value": 49.2,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-26T00:00:00Z",
-        "open": 49.21,
+        "open": 49.2,
         "high": 52.59,
         "low": 44.27,
-        "close": 49.22,
-        "value": 49.22,
+        "close": 49.2,
+        "value": 49.2,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-27T00:00:00Z",
-        "open": 49.22,
+        "open": 49.2,
         "high": 52.59,
         "low": 44.29,
-        "close": 49.26,
-        "value": 49.26,
+        "close": 49.24,
+        "value": 49.24,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-28T00:00:00Z",
-        "open": 49.26,
+        "open": 49.24,
         "high": 52.55,
         "low": 44.3,
-        "close": 49.37,
-        "value": 49.37,
+        "close": 49.35,
+        "value": 49.35,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-29T00:00:00Z",
-        "open": 49.37,
+        "open": 49.35,
         "high": 52.63,
-        "low": 44.31,
-        "close": 49.45,
-        "value": 49.45,
+        "low": 44.3,
+        "close": 49.42,
+        "value": 49.42,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-30T00:00:00Z",
-        "open": 49.45,
+        "open": 49.42,
         "high": 52.56,
         "low": 44.43,
-        "close": 49.52,
-        "value": 49.52,
+        "close": 49.5,
+        "value": 49.5,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-31T00:00:00Z",
-        "open": 49.52,
-        "high": 52.67,
+        "open": 49.5,
+        "high": 52.58,
         "low": 44.43,
-        "close": 49.57,
-        "value": 49.57,
+        "close": 49.56,
+        "value": 49.56,
+        "coverage": 21,
+        "category_coverage": 4
+      },
+      {
+        "timestamp": "2027-01-01T00:00:00Z",
+        "open": 49.56,
+        "high": 53.07,
+        "low": 44.45,
+        "close": 49.58,
+        "value": 49.58,
         "coverage": 21,
         "category_coverage": 4
       }
@@ -3420,7 +3454,7 @@ window.EROS_DATA = {
     },
     {
       "timestamp": "2022-07-01T00:00:00Z",
-      "value": 36.5,
+      "value": 37.9,
       "kind": "backcast",
       "coverage": 1.0,
       "components": [
@@ -3430,7 +3464,7 @@ window.EROS_DATA = {
         "almost_constant_online"
       ],
       "component_values": {
-        "young_adult_partnered_pct": 35.21,
+        "young_adult_partnered_pct": 36.03,
         "us_total_fertility_rate": 1.657,
         "marriage_rate": 6.2,
         "almost_constant_online": 46.0
@@ -3439,7 +3473,7 @@ window.EROS_DATA = {
     },
     {
       "timestamp": "2023-07-01T00:00:00Z",
-      "value": 34.7,
+      "value": 36.3,
       "kind": "backcast",
       "coverage": 1.0,
       "components": [
@@ -3449,7 +3483,7 @@ window.EROS_DATA = {
         "almost_constant_online"
       ],
       "component_values": {
-        "young_adult_partnered_pct": 34.96,
+        "young_adult_partnered_pct": 35.91,
         "us_total_fertility_rate": 1.617,
         "marriage_rate": 6.1,
         "almost_constant_online": 46.0
@@ -3458,7 +3492,7 @@ window.EROS_DATA = {
     },
     {
       "timestamp": "2024-07-01T00:00:00Z",
-      "value": 34.5,
+      "value": 35.5,
       "kind": "backcast",
       "coverage": 1.0,
       "components": [
@@ -3468,7 +3502,7 @@ window.EROS_DATA = {
         "almost_constant_online"
       ],
       "component_values": {
-        "young_adult_partnered_pct": 34.71,
+        "young_adult_partnered_pct": 35.31,
         "us_total_fertility_rate": 1.627,
         "marriage_rate": 6.1,
         "almost_constant_online": 46.0
@@ -4752,6 +4786,13 @@ window.EROS_DATA = {
     },
     {
       "timestamp": "2027-01-01T16:48:28.266663+00:00",
+      "value": 32.4,
+      "kind": "observed",
+      "coverage": 1.0,
+      "method_version": "headline-ehi-v2"
+    },
+    {
+      "timestamp": "2027-01-02T15:27:35.024324+00:00",
       "value": 32.4,
       "kind": "observed",
       "coverage": 1.0,
